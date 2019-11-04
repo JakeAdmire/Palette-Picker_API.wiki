@@ -8,18 +8,20 @@ Use this endpoint to request all or a specified project.
 	
 - **URL Params:**
 	- **Required:**
-	*none*
+	*N/A*
 	
 	- **Optional:**
 	`id=[integer]`
 	
 - **Data Params:**
-	*none*
+	*N/A*
 
 - **Success Response:**
-	- **Example:**
-	**Code:** 200
-	**Content:** 
+  - **Example:**
+
+    **Code:** 200
+
+    **Content:** 
 	```
 	[
 	  {
@@ -32,12 +34,16 @@ Use this endpoint to request all or a specified project.
 	]
 	```
 - **Error Response:**
-	- **Example:**
-	**Code:** 404 NOT FOUND
-	**Content:**  `{ "error": "Could not find a project with id 14" }`
-	- **OR:**
-		**Code:** 404 NOT FOUND
-		**Content:** `{ "error": "Could not find palettes with project id 14" }`
+  - **Example:**
+
+    **Code:** 404 NOT FOUND
+	
+    **Content:**  `{ "error": "Could not find a project with id 14" }`
+  - **OR:**
+		
+    **Code:** 404 NOT FOUND
+		
+    **Content:** `{ "error": "Could not find palettes with project id 14" }`
 - **Sample Call:**
 	- **Example:**
 	```
