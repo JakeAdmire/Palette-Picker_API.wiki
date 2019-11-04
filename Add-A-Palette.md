@@ -11,6 +11,7 @@ Use this endpoint to add a new project.
 	
 - **Data Params:**
 	- **Example:** 
+
 	```
 	{ 
 	  "name": [string], 
