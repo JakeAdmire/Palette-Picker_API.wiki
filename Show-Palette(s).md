@@ -8,18 +8,21 @@ Use this endpoint to request all or a specified palette.
 	
 - **URL Params:**
 	- **Required:**
-	*none*
+	*N/A*
 	
-	- **Optional:**
-	`id=[integer]`
+  - **Optional:**
+	
+    `id=[integer]`
 	
 - **Data Params:**
-	*none*
+	*N/A*
 
 - **Success Response:**
-	- **Example:**
-	**Code:** 200
-	**Content:** 
+  - **Example:**
+	
+    **Code:** 200
+	
+    **Content:** 
 	```
 	[ 
 	  { 
@@ -38,12 +41,14 @@ Use this endpoint to request all or a specified palette.
 	]
 	```
 - **Error Response:**
-	- **Example:**
-	**Code:** 404 NOT FOUND
-	**Content:**  `{ "error": "Could not find a palette with id 14" }`
+  - **Example:**
+	
+    **Code:** 404 NOT FOUND
+	
+    **Content:**  `{ "error": "Could not find a palette with id 14" }`
 	
 - **Sample Call:**
-	- **Example:**
+  - **Example:**
 	```
 	$.ajax({
 	    url: "/palettes",
@@ -53,7 +58,7 @@ Use this endpoint to request all or a specified palette.
         }
     });
 	```
-	- **OR:**
+  - **OR:**
 	```
 	$.ajax({
 	    url: "/palettes/14",
