@@ -11,6 +11,6 @@ Here you will find all the notes and documentation for every API endpoint availa
   - [Add A Project](https://github.com/JakeAdmire/Palette-Picker_API/wiki/Add-A-Project)
   - [Remove A Project]()
 - 'Palette' Endpoints
-  - [Show Palette(s)]()
+  - [Show Palette(s)](https://github.com/JakeAdmire/Palette-Picker_API/wiki/Show-Palette(s))
   - [Add A Palette]()
   - [Remove A Palette]()
