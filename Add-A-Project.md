@@ -7,23 +7,30 @@ Use this endpoint to add a new project.
 	`POST`
 	
 - **URL Params:**
-	*none*
+	*N/A*
 	
 - **Data Params:**
-	**Example:** `{ "title": [string] }`
+	
+  - **Required:** 
+
+    `{ "title": [string] }`
 
 - **Success Response:**
-	- **Example:**
-	 **Code:** 201
-	 **Content:** `{ "id": 14 }`
+  - **Example:**
+	 
+    **Code:** 201
+	 
+    **Content:** `{ "id": 14 }`
 
 - **Error Response:**
-	- **Example:**
-	**Code:** 422 Unprocessable Entity
-	**Content:**  `error: "Expected format: { title: <String> }. You're missing a 'title' property."  }`
+  - **Example:**
+	
+    **Code:** 422 Unprocessable Entity
+	
+    **Content:**  `{ "error": "Expected format: { title: <String> }. You're missing a 'title' property." }`
 	
 - **Sample Call:**
-	- **Example:**
+  - **Example:**
 	```
 	$.ajax({
 	    url: "/projects",
