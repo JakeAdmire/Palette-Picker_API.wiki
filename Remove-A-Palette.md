@@ -1,6 +1,6 @@
 Use this endpoint to remove an existing palette.
 
-- **URL**
+- **URL:**
 	`/palettes/:id` 
 	
 - **Method:** `DELETE`
@@ -8,9 +8,7 @@ Use this endpoint to remove an existing palette.
 - **URL Params:**
   - **Required:** `id=[integer]`
 	
-- **Data Params:**
-  
-  *N/A*
+- **Data Params:** *N/A*
 
 - **Success Response:**
   - **Example:**
