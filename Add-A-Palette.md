@@ -7,7 +7,7 @@ Use this endpoint to add a new project.
 	`POST`
 	
 - **URL Params:**
-	*none*
+	*N/A*
 	
 - **Data Params:**
 	- **Example:** 
@@ -23,14 +23,29 @@ Use this endpoint to add a new project.
 	```
 
 - **Success Response:**
-	- **Example:**
-	 **Code:** 201
-	 **Content:** `{ "id": 14 }`
+  - **Example:**
+	 
+    **Code:** 201
+	 
+    **Content:** `{ "id": 14 }`
 
 - **Error Response:**
-	- **Example:**
-	**Code:** 422 Unprocessable Entity
-	**Content:**  `{ "error": "Expected format: { name: <String>, color1: <String>, color2: <String>, color3: <String>, color4: <String>, color5: <String>}. You're missing a 'color2' property." }`
+  - **Example:**
+	
+    **Code:** 422 Unprocessable Entity
+	
+    **Content:**  
+
+    ```
+    { "error": "Expected format: { 
+      name: <String>, 
+      color1: <String>, 
+      color2: <String>, 
+      color3: <String>, 
+      color4: <String>, 
+      color5: <String>
+      }, You're missing a 'color2' property." 
+    }`
 	
 - **Sample Call:**
 	- **Example:**
