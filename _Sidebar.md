@@ -5,4 +5,4 @@
 - `Palette` Endpoints
   - [Show Palette(s)](https://github.com/JakeAdmire/Palette-Picker_API/wiki/Show-Palette(s))
   - [Add A Palette](https://github.com/JakeAdmire/Palette-Picker_API/wiki/Add-A-Palette)
-  - [Remove A Palette]()
+  - [Remove A Palette](https://github.com/JakeAdmire/Palette-Picker_API/wiki/Remove-A-Palette)
